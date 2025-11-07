@@ -1,0 +1,5 @@
+El rápido zorro marrón salta sobre el perro perezoso.
+La búsqueda de información es fundamental en la web moderna.
+El módulo de indización permite encontrar documentos relevantes.
+La función CADENA busca frases exactas dentro de los textos.
+Papas y chiles son ingredientes comunes en la cocina mexicana.
